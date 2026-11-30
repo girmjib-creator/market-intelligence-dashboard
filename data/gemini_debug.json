@@ -1,32 +1,31 @@
 {
-  "generated": "2026-11-27T23:30:23+09:00",
+  "generated": "2026-11-30T12:13:49+09:00",
   "model": "gemini-3.6-flash",
   "key_present": true,
   "key_prefix": "AQ.A",
-  "gem_calls_made": 17,
+  "gem_calls_made": 29,
   "gem_call_cap": 80,
-  "gem_quota_exhausted": false,
-  "elapsed_sec": 549.6,
+  "gem_quota_exhausted": true,
+  "elapsed_sec": 540.5,
   "notable": [
-    "퓨쳐켐",
-    "두산에너빌리티",
-    "LG전자",
-    "블룸에너지",
+    "삼성전기",
     "SK하이닉스",
-    "삼성전기"
+    "블룸에너지",
+    "팔란티어",
+    "테슬라",
+    "스페이스X"
   ],
   "market_note": false,
   "analyst_notes_ok": 0,
   "branch_counts": {
-    "triage_http_error": 2,
-    "no_hangul_or_garbage": 2,
-    "hl_ok": 2,
-    "summary_refused": 1,
-    "http_error": 3,
-    "hl_http_error": 5,
-    "empty_text": 1,
-    "triage_nojson": 1,
-    "offline_or_budget": 2880
+    "triage_http_error": 1,
+    "empty_text": 7,
+    "hl_empty": 5,
+    "summary_refused": 3,
+    "hl_ok": 4,
+    "triage_nojson": 3,
+    "hl_http_error": 1,
+    "offline_or_budget": 2892
   },
   "samples": [
     {
@@ -35,37 +34,20 @@
       "name": "애플"
     },
     {
-      "branch": "no_hangul_or_garbage",
-      "snippet": "]`"
+      "branch": "empty_text",
+      "status": 200,
+      "finish": "MAX_TOKENS",
+      "urlmeta": ""
     },
     {
-      "branch": "hl_ok",
-      "snippet": "※ 제목 기반 추정(본문 미확인)\n※ 제목 기반 추정(본문 미확"
+      "branch": "hl_empty"
     },
     {
       "branch": "summary_refused",
       "snippet": "요약불가"
     },
     {
-      "branch": "hl_ok",
-      "snippet": "※ 제목 기반 추정(본문 미확인)\n※ 제목 기반 추정(본문 미"
-    },
-    {
-      "branch": "http_error",
-      "status": null,
-      "msg": "",
-      "code": null,
-      "estatus": null,
-      "key_prefix": "AQ.A"
-    },
-    {
-      "branch": "hl_http_error",
-      "status": null
-    },
-    {
-      "branch": "triage_http_error",
-      "status": null,
-      "name": "마이크로소프트"
+      "branch": "hl_empty"
     },
     {
       "branch": "empty_text",
@@ -74,20 +56,30 @@
       "urlmeta": ""
     },
     {
-      "branch": "hl_http_error",
-      "status": null
+      "branch": "hl_ok",
+      "snippet": "※ 제목 기반 추정(본문 미확인)\n※ 제목 기반 추정(본"
     },
     {
-      "branch": "http_error",
-      "status": null,
-      "msg": "",
-      "code": null,
-      "estatus": null,
-      "key_prefix": "AQ.A"
+      "branch": "triage_nojson",
+      "name": "마이크로소프트",
+      "snippet": "{\"keep\":[{\"i\":1,\"tag\":\"규제\""
     },
     {
-      "branch": "hl_http_error",
-      "status": null
+      "branch": "summary_refused",
+      "snippet": "요약불가"
+    },
+    {
+      "branch": "hl_ok",
+      "snippet": "※ 제목 기반 추정(본문 미확인)\n※ 제목 기반 추정(본문 미확인"
+    },
+    {
+      "branch": "empty_text",
+      "status": 200,
+      "finish": "MAX_TOKENS",
+      "urlmeta": ""
+    },
+    {
+      "branch": "hl_empty"
     }
   ]
 }
