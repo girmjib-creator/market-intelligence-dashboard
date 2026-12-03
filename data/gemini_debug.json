@@ -1,33 +1,45 @@
 {
-  "generated": "2026-12-03T13:27:46+09:00",
+  "generated": "2026-12-04T06:24:05+09:00",
   "model": "gemini-3.6-flash",
   "key_present": true,
   "key_prefix": "AQ.A",
-  "gem_calls_made": 9,
+  "gem_calls_made": 20,
   "gem_call_cap": 80,
   "gem_quota_exhausted": true,
-  "elapsed_sec": 541.0,
+  "elapsed_sec": 540.5,
   "notable": [
     "두산에너빌리티",
     "삼성전기",
-    "SK하이닉스",
     "LG전자",
-    "현대차",
-    "엔비디아"
+    "퓨쳐켐",
+    "메타",
+    "GE베르노바"
   ],
   "market_note": false,
   "analyst_notes_ok": 0,
   "branch_counts": {
-    "triage_http_error": 2,
-    "http_error": 3,
-    "hl_http_error": 3,
-    "offline_or_budget": 3016
+    "triage_http_error": 3,
+    "http_error": 8,
+    "hl_http_error": 8,
+    "offline_or_budget": 3041
   },
   "samples": [
     {
       "branch": "triage_http_error",
-      "status": 503,
+      "status": null,
       "name": "애플"
+    },
+    {
+      "branch": "http_error",
+      "status": null,
+      "msg": "",
+      "code": null,
+      "estatus": null,
+      "key_prefix": "AQ.A"
+    },
+    {
+      "branch": "hl_http_error",
+      "status": null
     },
     {
       "branch": "http_error",
@@ -51,36 +63,36 @@
     },
     {
       "branch": "hl_http_error",
-      "status": null
+      "status": 503
+    },
+    {
+      "branch": "triage_http_error",
+      "status": 503,
+      "name": "마이크로소프트"
     },
     {
       "branch": "http_error",
-      "status": null,
-      "msg": "",
-      "code": null,
-      "estatus": null,
+      "status": 503,
+      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "code": 503,
+      "estatus": "UNAVAILABLE",
       "key_prefix": "AQ.A"
     },
     {
       "branch": "hl_http_error",
-      "status": null
+      "status": 503
     },
     {
-      "branch": "triage_http_error",
-      "status": 429,
-      "name": "마이크로소프트"
+      "branch": "http_error",
+      "status": 503,
+      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "code": 503,
+      "estatus": "UNAVAILABLE",
+      "key_prefix": "AQ.A"
     },
     {
-      "branch": "offline_or_budget"
-    },
-    {
-      "branch": "offline_or_budget"
-    },
-    {
-      "branch": "offline_or_budget"
-    },
-    {
-      "branch": "offline_or_budget"
+      "branch": "hl_http_error",
+      "status": 503
     }
   ]
 }
