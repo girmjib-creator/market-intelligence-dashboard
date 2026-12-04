@@ -1,98 +1,72 @@
 {
-  "generated": "2026-12-04T06:24:05+09:00",
+  "generated": "2026-12-04T14:39:34+09:00",
   "model": "gemini-3.6-flash",
   "key_present": true,
   "key_prefix": "AQ.A",
-  "gem_calls_made": 20,
+  "gem_calls_made": 7,
   "gem_call_cap": 80,
   "gem_quota_exhausted": true,
-  "elapsed_sec": 540.5,
+  "elapsed_sec": 540.9,
   "notable": [
-    "두산에너빌리티",
     "삼성전기",
+    "두산에너빌리티",
     "LG전자",
-    "퓨쳐켐",
-    "메타",
-    "GE베르노바"
+    "삼성전자",
+    "엔알비",
+    "현대차"
   ],
   "market_note": false,
   "analyst_notes_ok": 0,
   "branch_counts": {
-    "triage_http_error": 3,
-    "http_error": 8,
-    "hl_http_error": 8,
-    "offline_or_budget": 3041
+    "triage_nojson": 1,
+    "no_hangul_or_garbage": 1,
+    "hl_ok": 1,
+    "summary_refused": 1,
+    "hl_http_error": 1,
+    "offline_or_budget": 3067
   },
   "samples": [
     {
-      "branch": "triage_http_error",
-      "status": null,
-      "name": "애플"
+      "branch": "triage_nojson",
+      "name": "애플",
+      "snippet": "{\"keep\":[{\"i\":1,\""
     },
     {
-      "branch": "http_error",
-      "status": null,
-      "msg": "",
-      "code": null,
-      "estatus": null,
-      "key_prefix": "AQ.A"
+      "branch": "no_hangul_or_garbage",
+      "snippet": "*   Use `google:browse` to get the content."
     },
     {
-      "branch": "hl_http_error",
-      "status": null
+      "branch": "hl_ok",
+      "snippet": "※ 제목 기반 추정(본문 미확인)"
     },
     {
-      "branch": "http_error",
-      "status": null,
-      "msg": "",
-      "code": null,
-      "estatus": null,
-      "key_prefix": "AQ.A"
+      "branch": "summary_refused",
+      "snippet": "요약불가"
     },
     {
       "branch": "hl_http_error",
-      "status": 503
+      "status": 429
     },
     {
-      "branch": "http_error",
-      "status": 503,
-      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "code": 503,
-      "estatus": "UNAVAILABLE",
-      "key_prefix": "AQ.A"
+      "branch": "offline_or_budget"
     },
     {
-      "branch": "hl_http_error",
-      "status": 503
+      "branch": "offline_or_budget"
     },
     {
-      "branch": "triage_http_error",
-      "status": 503,
-      "name": "마이크로소프트"
+      "branch": "offline_or_budget"
     },
     {
-      "branch": "http_error",
-      "status": 503,
-      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "code": 503,
-      "estatus": "UNAVAILABLE",
-      "key_prefix": "AQ.A"
+      "branch": "offline_or_budget"
     },
     {
-      "branch": "hl_http_error",
-      "status": 503
+      "branch": "offline_or_budget"
     },
     {
-      "branch": "http_error",
-      "status": 503,
-      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "code": 503,
-      "estatus": "UNAVAILABLE",
-      "key_prefix": "AQ.A"
+      "branch": "offline_or_budget"
     },
     {
-      "branch": "hl_http_error",
-      "status": 503
+      "branch": "offline_or_budget"
     }
   ]
 }
