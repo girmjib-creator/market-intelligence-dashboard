@@ -1,72 +1,100 @@
 {
-  "generated": "2026-12-04T14:39:34+09:00",
+  "generated": "2026-12-04T19:57:52+09:00",
   "model": "gemini-3.6-flash",
   "key_present": true,
   "key_prefix": "AQ.A",
-  "gem_calls_made": 7,
+  "gem_calls_made": 20,
   "gem_call_cap": 80,
-  "gem_quota_exhausted": true,
-  "elapsed_sec": 540.9,
+  "gem_quota_exhausted": false,
+  "elapsed_sec": 560.9,
   "notable": [
     "삼성전기",
     "두산에너빌리티",
     "LG전자",
+    "SK하이닉스",
     "삼성전자",
-    "엔알비",
     "현대차"
   ],
   "market_note": false,
   "analyst_notes_ok": 0,
   "branch_counts": {
-    "triage_nojson": 1,
-    "no_hangul_or_garbage": 1,
-    "hl_ok": 1,
-    "summary_refused": 1,
-    "hl_http_error": 1,
-    "offline_or_budget": 3067
+    "triage_http_error": 3,
+    "http_error": 8,
+    "hl_http_error": 6,
+    "hl_empty": 2,
+    "empty_text": 1,
+    "offline_or_budget": 3059
   },
   "samples": [
     {
-      "branch": "triage_nojson",
-      "name": "애플",
-      "snippet": "{\"keep\":[{\"i\":1,\""
+      "branch": "triage_http_error",
+      "status": null,
+      "name": "애플"
     },
     {
-      "branch": "no_hangul_or_garbage",
-      "snippet": "*   Use `google:browse` to get the content."
-    },
-    {
-      "branch": "hl_ok",
-      "snippet": "※ 제목 기반 추정(본문 미확인)"
-    },
-    {
-      "branch": "summary_refused",
-      "snippet": "요약불가"
+      "branch": "http_error",
+      "status": 503,
+      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "code": 503,
+      "estatus": "UNAVAILABLE",
+      "key_prefix": "AQ.A"
     },
     {
       "branch": "hl_http_error",
-      "status": 429
+      "status": null
     },
     {
-      "branch": "offline_or_budget"
+      "branch": "http_error",
+      "status": 503,
+      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "code": 503,
+      "estatus": "UNAVAILABLE",
+      "key_prefix": "AQ.A"
     },
     {
-      "branch": "offline_or_budget"
+      "branch": "hl_http_error",
+      "status": 503
     },
     {
-      "branch": "offline_or_budget"
+      "branch": "http_error",
+      "status": null,
+      "msg": "",
+      "code": null,
+      "estatus": null,
+      "key_prefix": "AQ.A"
     },
     {
-      "branch": "offline_or_budget"
+      "branch": "hl_http_error",
+      "status": null
     },
     {
-      "branch": "offline_or_budget"
+      "branch": "triage_http_error",
+      "status": 503,
+      "name": "알파벳"
     },
     {
-      "branch": "offline_or_budget"
+      "branch": "http_error",
+      "status": 503,
+      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "code": 503,
+      "estatus": "UNAVAILABLE",
+      "key_prefix": "AQ.A"
     },
     {
-      "branch": "offline_or_budget"
+      "branch": "hl_http_error",
+      "status": null
+    },
+    {
+      "branch": "http_error",
+      "status": null,
+      "msg": "",
+      "code": null,
+      "estatus": null,
+      "key_prefix": "AQ.A"
+    },
+    {
+      "branch": "hl_http_error",
+      "status": null
     }
   ]
 }
