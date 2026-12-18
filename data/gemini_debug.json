@@ -1,28 +1,28 @@
 {
-  "generated": "2026-12-18T10:17:37+09:00",
+  "generated": "2026-12-18T19:53:03+09:00",
   "model": "gemini-3.6-flash",
   "key_present": true,
   "key_prefix": "AQ.A",
-  "gem_calls_made": 12,
+  "gem_calls_made": 17,
   "gem_call_cap": 80,
-  "gem_quota_exhausted": true,
-  "elapsed_sec": 541.7,
+  "gem_quota_exhausted": false,
+  "elapsed_sec": 576.4,
   "notable": [
-    "GE베르노바",
-    "블룸에너지",
-    "두산에너빌리티",
     "엔비디아",
-    "메타",
-    "스페이스X"
+    "블룸에너지",
+    "팔란티어",
+    "GE베르노바",
+    "두산에너빌리티",
+    "메타"
   ],
   "market_note": false,
   "analyst_notes_ok": 0,
   "branch_counts": {
-    "triage_http_error": 1,
-    "http_error": 4,
-    "hl_http_error": 3,
-    "triage_nojson": 1,
-    "offline_or_budget": 3463
+    "triage_http_error": 3,
+    "http_error": 6,
+    "hl_http_error": 7,
+    "empty_text": 1,
+    "offline_or_budget": 3472
   },
   "samples": [
     {
@@ -44,10 +44,10 @@
     },
     {
       "branch": "http_error",
-      "status": null,
-      "msg": "",
-      "code": null,
-      "estatus": null,
+      "status": 503,
+      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "code": 503,
+      "estatus": "UNAVAILABLE",
       "key_prefix": "AQ.A"
     },
     {
@@ -64,29 +64,34 @@
     },
     {
       "branch": "hl_http_error",
+      "status": 503
+    },
+    {
+      "branch": "triage_http_error",
+      "status": null,
+      "name": "마이크로소프트"
+    },
+    {
+      "branch": "empty_text",
+      "status": 200,
+      "finish": "MAX_TOKENS",
+      "urlmeta": ""
+    },
+    {
+      "branch": "hl_http_error",
       "status": null
     },
     {
-      "branch": "triage_nojson",
-      "name": "마이크로소프트",
-      "snippet": "10 Technology Stock Picks for"
-    },
-    {
       "branch": "http_error",
-      "status": 429,
-      "msg": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.goo",
-      "code": 429,
-      "estatus": "RESOURCE_EXHAUSTED",
+      "status": null,
+      "msg": "",
+      "code": null,
+      "estatus": null,
       "key_prefix": "AQ.A"
     },
     {
-      "branch": "offline_or_budget"
-    },
-    {
-      "branch": "offline_or_budget"
-    },
-    {
-      "branch": "offline_or_budget"
+      "branch": "hl_http_error",
+      "status": null
     }
   ]
 }

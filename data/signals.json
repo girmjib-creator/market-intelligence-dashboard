@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-18T10:17:37.079122+09:00",
+ "generated": "2026-12-18T19:53:03.445483+09:00",
  "date": "2026-12-18",
  "signals": [
-  {
-   "name": "GE베르노바",
-   "code": "GEV",
-   "market": "US",
-   "type": "급변",
-   "detail": "+8.6% 급등",
-   "strength": 3
-  },
   {
    "name": "블룸에너지",
    "code": "BE",
    "market": "US",
    "type": "급변",
-   "detail": "+7.8% 급등",
+   "detail": "+10.5% 급등",
+   "strength": 3
+  },
+  {
+   "name": "엔비디아",
+   "code": "NVDA",
+   "market": "US",
+   "type": "급변",
+   "detail": "+11.8% 급등",
    "strength": 3
   },
   {
@@ -23,7 +23,7 @@
    "code": "GEV",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 10건",
+   "detail": "최근 뉴스 5일 활발·3일 12건",
    "strength": 2
   },
   {
@@ -31,7 +31,7 @@
    "code": "GEV",
    "market": "US",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -19.8% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -15.8% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -39,7 +39,7 @@
    "code": "066570",
    "market": "KR",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 6건",
+   "detail": "최근 뉴스 5일 활발·3일 7건",
    "strength": 2
   },
   {
@@ -47,7 +47,7 @@
    "code": "066570",
    "market": "KR",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -18.5% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -18.9% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -55,7 +55,7 @@
    "code": "000660",
    "market": "KR",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -25.4% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -26.8% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -79,7 +79,7 @@
    "code": "034020",
    "market": "KR",
    "type": "급변",
-   "detail": "+5.0% 급등",
+   "detail": "+4.2% 급등",
    "strength": 2
   },
   {
@@ -87,7 +87,7 @@
    "code": "034020",
    "market": "KR",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -29.5% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -30.0% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -103,7 +103,7 @@
    "code": "MSFT",
    "market": "US",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -12.6% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -9.1% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -111,7 +111,7 @@
    "code": "META",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 16건",
+   "detail": "최근 뉴스 5일 활발·3일 18건",
    "strength": 2
   },
   {
@@ -119,7 +119,7 @@
    "code": "META",
    "market": "US",
    "type": "괴리",
-   "detail": "뉴스+주가 +23.3% 동반(과열 경계)",
+   "detail": "뉴스+주가 +28.0% 동반(과열 경계)",
    "strength": 2
   },
   {
@@ -127,15 +127,7 @@
    "code": "BE",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 6일 활발·3일 12건",
-   "strength": 2
-  },
-  {
-   "name": "블룸에너지",
-   "code": "BE",
-   "market": "US",
-   "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -4.7% 눌림(역발상 관심)",
+   "detail": "최근 뉴스 6일 활발·3일 15건",
    "strength": 2
   },
   {
@@ -143,7 +135,7 @@
    "code": "009150",
    "market": "KR",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -24.3% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -25.9% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -151,7 +143,7 @@
    "code": "005930",
    "market": "KR",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 12건",
+   "detail": "최근 뉴스 5일 활발·3일 14건",
    "strength": 2
   },
   {
@@ -159,7 +151,7 @@
    "code": "005930",
    "market": "KR",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -30.3% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -30.8% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -171,19 +163,27 @@
    "strength": 2
   },
   {
-   "name": "아마존",
-   "code": "AMZN",
+   "name": "스페이스X",
+   "code": "SPCX",
    "market": "US",
-   "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 13건",
+   "type": "괴리",
+   "detail": "뉴스+주가 +11.3% 동반(과열 경계)",
    "strength": 2
   },
   {
    "name": "아마존",
    "code": "AMZN",
    "market": "US",
-   "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -3.2% 눌림(역발상 관심)",
+   "type": "이슈가열",
+   "detail": "최근 뉴스 5일 활발·3일 15건",
+   "strength": 2
+  },
+  {
+   "name": "알파벳",
+   "code": "GOOGL",
+   "market": "US",
+   "type": "급변",
+   "detail": "+5.2% 급등",
    "strength": 2
   },
   {
@@ -199,7 +199,7 @@
    "code": "GOOGL",
    "market": "US",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -22.9% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -18.8% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -207,7 +207,7 @@
    "code": "AAPL",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 6일 활발·3일 16건",
+   "detail": "최근 뉴스 6일 활발·3일 17건",
    "strength": 2
   },
   {
@@ -215,7 +215,7 @@
    "code": "NVDA",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 16건",
+   "detail": "최근 뉴스 5일 활발·3일 17건",
    "strength": 2
   },
   {
@@ -223,15 +223,7 @@
    "code": "NVDA",
    "market": "US",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -42.6% 눌림(역발상 관심)",
-   "strength": 2
-  },
-  {
-   "name": "엔알비",
-   "code": "475230",
-   "market": "KR",
-   "type": "급변",
-   "detail": "+3.4% 급등",
+   "detail": "뉴스 활발한데 주가 -35.8% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -239,7 +231,15 @@
    "code": "TSLA",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 6일 활발·3일 16건",
+   "detail": "최근 뉴스 6일 활발·3일 18건",
+   "strength": 2
+  },
+  {
+   "name": "팔란티어",
+   "code": "PLTR",
+   "market": "US",
+   "type": "급변",
+   "detail": "+6.5% 급등",
    "strength": 2
   },
   {
@@ -247,7 +247,15 @@
    "code": "PLTR",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 6일 활발·3일 10건",
+   "detail": "최근 뉴스 6일 활발·3일 12건",
+   "strength": 2
+  },
+  {
+   "name": "팔란티어",
+   "code": "PLTR",
+   "market": "US",
+   "type": "괴리",
+   "detail": "뉴스+주가 +8.3% 동반(과열 경계)",
    "strength": 2
   },
   {
@@ -255,7 +263,7 @@
    "code": "220100",
    "market": "KR",
    "type": "급변",
-   "detail": "-3.1% 급락",
+   "detail": "-4.0% 급락",
    "strength": 2
   },
   {
@@ -263,7 +271,7 @@
    "code": "015760",
    "market": "KR",
    "type": "급변",
-   "detail": "-3.7% 급락",
+   "detail": "-4.4% 급락",
    "strength": 2
   },
   {
@@ -271,7 +279,15 @@
    "code": "015760",
    "market": "KR",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -15.8% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -16.3% 눌림(역발상 관심)",
+   "strength": 2
+  },
+  {
+   "name": "현대차",
+   "code": "005380",
+   "market": "KR",
+   "type": "급변",
+   "detail": "+3.2% 급등",
    "strength": 2
   },
   {
@@ -279,7 +295,7 @@
    "code": "005380",
    "market": "KR",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -34.8% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -33.6% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -299,6 +315,14 @@
    "strength": 1
   },
   {
+   "name": "마이크로소프트",
+   "code": "MSFT",
+   "market": "US",
+   "type": "모멘텀",
+   "detail": "단기 이평 상향 돌파(상승 전환 조짐)",
+   "strength": 1
+  },
+  {
    "name": "메타",
    "code": "META",
    "market": "US",
@@ -307,11 +331,43 @@
    "strength": 1
   },
   {
-   "name": "퓨쳐켐",
-   "code": "220100",
+   "name": "삼성전기",
+   "code": "009150",
    "market": "KR",
+   "type": "이슈가열",
+   "detail": "최근 뉴스 2일 활발·3일 4건",
+   "strength": 1
+  },
+  {
+   "name": "스페이스X",
+   "code": "SPCX",
+   "market": "US",
    "type": "모멘텀",
-   "detail": "단기 이평 하향 이탈(하락 전환 조짐)",
+   "detail": "단기 이평 상향 돌파(상승 전환 조짐)",
+   "strength": 1
+  },
+  {
+   "name": "아마존",
+   "code": "AMZN",
+   "market": "US",
+   "type": "모멘텀",
+   "detail": "단기 이평 상향 돌파(상승 전환 조짐)",
+   "strength": 1
+  },
+  {
+   "name": "알파벳",
+   "code": "GOOGL",
+   "market": "US",
+   "type": "모멘텀",
+   "detail": "단기 이평 상향 돌파(상승 전환 조짐)",
+   "strength": 1
+  },
+  {
+   "name": "엔비디아",
+   "code": "NVDA",
+   "market": "US",
+   "type": "모멘텀",
+   "detail": "단기 이평 상향 돌파(상승 전환 조짐)",
    "strength": 1
   },
   {
@@ -319,7 +375,7 @@
    "code": "015760",
    "market": "KR",
    "type": "이슈가열",
-   "detail": "최근 뉴스 3일 활발·3일 5건",
+   "detail": "최근 뉴스 3일 활발·3일 6건",
    "strength": 1
   },
   {
@@ -327,7 +383,15 @@
    "code": "005380",
    "market": "KR",
    "type": "이슈가열",
-   "detail": "최근 뉴스 3일 활발·3일 6건",
+   "detail": "최근 뉴스 3일 활발·3일 7건",
+   "strength": 1
+  },
+  {
+   "name": "현대차",
+   "code": "005380",
+   "market": "KR",
+   "type": "모멘텀",
+   "detail": "단기 이평 상향 돌파(상승 전환 조짐)",
    "strength": 1
   }
  ]
