@@ -1,29 +1,27 @@
 {
-  "generated": "2026-12-21T09:58:57+09:00",
+  "generated": "2026-12-21T21:29:07+09:00",
   "model": "gemini-3.6-flash",
   "key_present": true,
   "key_prefix": "AQ.A",
-  "gem_calls_made": 21,
+  "gem_calls_made": 23,
   "gem_call_cap": 80,
-  "gem_quota_exhausted": false,
-  "elapsed_sec": 548.6,
+  "gem_quota_exhausted": true,
+  "elapsed_sec": 541.7,
   "notable": [
     "현대차",
-    "LG전자",
     "팔란티어",
+    "삼성전자",
     "테슬라",
-    "엔비디아",
-    "퓨쳐켐"
+    "마이크로소프트",
+    "엔비디아"
   ],
   "market_note": false,
   "analyst_notes_ok": 0,
   "branch_counts": {
     "triage_http_error": 4,
-    "http_error": 7,
-    "hl_http_error": 5,
-    "hl_ok": 3,
-    "no_hangul_or_garbage": 1,
-    "offline_or_budget": 3477
+    "http_error": 9,
+    "hl_http_error": 8,
+    "offline_or_budget": 3502
   },
   "samples": [
     {
@@ -41,49 +39,53 @@
     },
     {
       "branch": "hl_http_error",
-      "status": null
+      "status": 503
     },
     {
       "branch": "triage_http_error",
-      "status": null,
-      "name": "알파벳"
+      "status": 503,
+      "name": "마이크로소프트"
     },
     {
       "branch": "http_error",
-      "status": null,
-      "msg": "",
-      "code": null,
-      "estatus": null,
+      "status": 503,
+      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "code": 503,
+      "estatus": "UNAVAILABLE",
       "key_prefix": "AQ.A"
-    },
-    {
-      "branch": "hl_ok",
-      "snippet": "※ 제목 기반 추정(본문 미확인)\n※ 제목 기반 추정(본"
-    },
-    {
-      "branch": "no_hangul_or_garbage",
-      "snippet": "Let's check if the URL content can be retrieved first using `google:browse`.\n\n3.  **Step 1: Execute"
     },
     {
       "branch": "hl_http_error",
-      "status": null
+      "status": 503
     },
     {
       "branch": "http_error",
-      "status": null,
-      "msg": "",
-      "code": null,
-      "estatus": null,
+      "status": 503,
+      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "code": 503,
+      "estatus": "UNAVAILABLE",
       "key_prefix": "AQ.A"
     },
     {
-      "branch": "hl_ok",
-      "snippet": "※ 제목 기반 추정(본문 미확인)\n※ 제목 기반 추정(본"
+      "branch": "hl_http_error",
+      "status": 503
+    },
+    {
+      "branch": "http_error",
+      "status": 503,
+      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "code": 503,
+      "estatus": "UNAVAILABLE",
+      "key_prefix": "AQ.A"
+    },
+    {
+      "branch": "hl_http_error",
+      "status": 503
     },
     {
       "branch": "triage_http_error",
-      "status": null,
-      "name": "아마존"
+      "status": 503,
+      "name": "알파벳"
     },
     {
       "branch": "http_error",
