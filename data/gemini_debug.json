@@ -1,46 +1,35 @@
 {
-  "generated": "2026-12-18T19:53:03+09:00",
+  "generated": "2026-12-21T09:58:57+09:00",
   "model": "gemini-3.6-flash",
   "key_present": true,
   "key_prefix": "AQ.A",
-  "gem_calls_made": 17,
+  "gem_calls_made": 21,
   "gem_call_cap": 80,
   "gem_quota_exhausted": false,
-  "elapsed_sec": 576.4,
+  "elapsed_sec": 548.6,
   "notable": [
-    "엔비디아",
-    "블룸에너지",
+    "현대차",
+    "LG전자",
     "팔란티어",
-    "GE베르노바",
-    "두산에너빌리티",
-    "메타"
+    "테슬라",
+    "엔비디아",
+    "퓨쳐켐"
   ],
   "market_note": false,
   "analyst_notes_ok": 0,
   "branch_counts": {
-    "triage_http_error": 3,
-    "http_error": 6,
-    "hl_http_error": 7,
-    "empty_text": 1,
-    "offline_or_budget": 3472
+    "triage_http_error": 4,
+    "http_error": 7,
+    "hl_http_error": 5,
+    "hl_ok": 3,
+    "no_hangul_or_garbage": 1,
+    "offline_or_budget": 3477
   },
   "samples": [
     {
       "branch": "triage_http_error",
       "status": null,
       "name": "애플"
-    },
-    {
-      "branch": "http_error",
-      "status": null,
-      "msg": "",
-      "code": null,
-      "estatus": null,
-      "key_prefix": "AQ.A"
-    },
-    {
-      "branch": "hl_http_error",
-      "status": null
     },
     {
       "branch": "http_error",
@@ -55,6 +44,11 @@
       "status": null
     },
     {
+      "branch": "triage_http_error",
+      "status": null,
+      "name": "알파벳"
+    },
+    {
       "branch": "http_error",
       "status": null,
       "msg": "",
@@ -63,35 +57,41 @@
       "key_prefix": "AQ.A"
     },
     {
+      "branch": "hl_ok",
+      "snippet": "※ 제목 기반 추정(본문 미확인)\n※ 제목 기반 추정(본"
+    },
+    {
+      "branch": "no_hangul_or_garbage",
+      "snippet": "Let's check if the URL content can be retrieved first using `google:browse`.\n\n3.  **Step 1: Execute"
+    },
+    {
       "branch": "hl_http_error",
-      "status": 503
+      "status": null
+    },
+    {
+      "branch": "http_error",
+      "status": null,
+      "msg": "",
+      "code": null,
+      "estatus": null,
+      "key_prefix": "AQ.A"
+    },
+    {
+      "branch": "hl_ok",
+      "snippet": "※ 제목 기반 추정(본문 미확인)\n※ 제목 기반 추정(본"
     },
     {
       "branch": "triage_http_error",
       "status": null,
-      "name": "마이크로소프트"
-    },
-    {
-      "branch": "empty_text",
-      "status": 200,
-      "finish": "MAX_TOKENS",
-      "urlmeta": ""
-    },
-    {
-      "branch": "hl_http_error",
-      "status": null
+      "name": "아마존"
     },
     {
       "branch": "http_error",
-      "status": null,
-      "msg": "",
-      "code": null,
-      "estatus": null,
+      "status": 503,
+      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "code": 503,
+      "estatus": "UNAVAILABLE",
       "key_prefix": "AQ.A"
-    },
-    {
-      "branch": "hl_http_error",
-      "status": null
     }
   ]
 }
