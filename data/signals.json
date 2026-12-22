@@ -1,29 +1,13 @@
 {
- "generated": "2026-12-21T21:29:07.965157+09:00",
- "date": "2026-12-21",
+ "generated": "2026-12-22T12:08:03.132712+09:00",
+ "date": "2026-12-22",
  "signals": [
-  {
-   "name": "현대차",
-   "code": "005380",
-   "market": "KR",
-   "type": "급변",
-   "detail": "+16.6% 급등",
-   "strength": 3
-  },
   {
    "name": "GE베르노바",
    "code": "GEV",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 4일 활발·3일 0건",
-   "strength": 2
-  },
-  {
-   "name": "LG전자",
-   "code": "066570",
-   "market": "KR",
-   "type": "급변",
-   "detail": "+4.8% 급등",
+   "detail": "최근 뉴스 4일 활발·3일 1건",
    "strength": 2
   },
   {
@@ -31,7 +15,23 @@
    "code": "066570",
    "market": "KR",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 1건",
+   "detail": "최근 뉴스 5일 활발·3일 2건",
+   "strength": 2
+  },
+  {
+   "name": "SK하이닉스",
+   "code": "000660",
+   "market": "KR",
+   "type": "급변",
+   "detail": "-4.6% 급락",
+   "strength": 2
+  },
+  {
+   "name": "SK하이닉스",
+   "code": "000660",
+   "market": "KR",
+   "type": "이슈가열",
+   "detail": "최근 뉴스 4일 활발·3일 6건",
    "strength": 2
   },
   {
@@ -39,23 +39,23 @@
    "code": "000660",
    "market": "KR",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -25.4% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -28.8% 눌림(역발상 관심)",
    "strength": 2
   },
   {
-   "name": "네이버",
-   "code": "035420",
-   "market": "KR",
-   "type": "급변",
-   "detail": "+4.4% 급등",
-   "strength": 2
-  },
-  {
-   "name": "네이버",
-   "code": "035420",
+   "name": "두산에너빌리티",
+   "code": "034020",
    "market": "KR",
    "type": "이슈가열",
-   "detail": "최근 뉴스 4일 활발·3일 1건",
+   "detail": "최근 뉴스 4일 활발·3일 3건",
+   "strength": 2
+  },
+  {
+   "name": "두산에너빌리티",
+   "code": "034020",
+   "market": "KR",
+   "type": "괴리",
+   "detail": "뉴스 활발한데 주가 -28.8% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -63,7 +63,7 @@
    "code": "MSFT",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 3건",
+   "detail": "최근 뉴스 5일 활발·3일 6건",
    "strength": 2
   },
   {
@@ -71,7 +71,7 @@
    "code": "MSFT",
    "market": "US",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -6.4% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -5.1% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -79,7 +79,7 @@
    "code": "META",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 5건",
+   "detail": "최근 뉴스 5일 활발·3일 8건",
    "strength": 2
   },
   {
@@ -87,7 +87,7 @@
    "code": "META",
    "market": "US",
    "type": "괴리",
-   "detail": "뉴스+주가 +29.6% 동반(과열 경계)",
+   "detail": "뉴스+주가 +31.4% 동반(과열 경계)",
    "strength": 2
   },
   {
@@ -95,7 +95,15 @@
    "code": "BE",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 2건",
+   "detail": "최근 뉴스 5일 활발·3일 5건",
+   "strength": 2
+  },
+  {
+   "name": "삼성전기",
+   "code": "009150",
+   "market": "KR",
+   "type": "급변",
+   "detail": "-4.3% 급락",
    "strength": 2
   },
   {
@@ -103,7 +111,7 @@
    "code": "005930",
    "market": "KR",
    "type": "급변",
-   "detail": "+4.7% 급등",
+   "detail": "-3.2% 급락",
    "strength": 2
   },
   {
@@ -111,7 +119,7 @@
    "code": "005930",
    "market": "KR",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 5건",
+   "detail": "최근 뉴스 5일 활발·3일 7건",
    "strength": 2
   },
   {
@@ -119,7 +127,7 @@
    "code": "005930",
    "market": "KR",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -27.5% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -29.8% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -127,7 +135,7 @@
    "code": "SPCX",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 4건",
+   "detail": "최근 뉴스 5일 활발·3일 7건",
    "strength": 2
   },
   {
@@ -135,7 +143,7 @@
    "code": "SPCX",
    "market": "US",
    "type": "괴리",
-   "detail": "뉴스+주가 +12.4% 동반(과열 경계)",
+   "detail": "뉴스+주가 +10.8% 동반(과열 경계)",
    "strength": 2
   },
   {
@@ -143,7 +151,7 @@
    "code": "AMZN",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 4건",
+   "detail": "최근 뉴스 5일 활발·3일 7건",
    "strength": 2
   },
   {
@@ -151,7 +159,7 @@
    "code": "GOOGL",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 5건",
+   "detail": "최근 뉴스 5일 활발·3일 8건",
    "strength": 2
   },
   {
@@ -159,7 +167,7 @@
    "code": "GOOGL",
    "market": "US",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -18.1% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -15.9% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -167,63 +175,87 @@
    "code": "AAPL",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 2건",
+   "detail": "최근 뉴스 5일 활발·3일 5건",
+   "strength": 2
+  },
+  {
+   "name": "애플",
+   "code": "AAPL",
+   "market": "US",
+   "type": "괴리",
+   "detail": "뉴스+주가 +10.6% 동반(과열 경계)",
    "strength": 2
   },
   {
    "name": "엔비디아",
    "code": "NVDA",
+   "market": "US",
+   "type": "이슈가열",
+   "detail": "최근 뉴스 5일 활발·3일 8건",
+   "strength": 2
+  },
+  {
+   "name": "엔비디아",
+   "code": "NVDA",
+   "market": "US",
+   "type": "괴리",
+   "detail": "뉴스 활발한데 주가 -34.1% 눌림(역발상 관심)",
+   "strength": 2
+  },
+  {
+   "name": "엔알비",
+   "code": "475230",
+   "market": "KR",
+   "type": "급변",
+   "detail": "-4.5% 급락",
+   "strength": 2
+  },
+  {
+   "name": "엔알비",
+   "code": "475230",
+   "market": "KR",
+   "type": "모멘텀",
+   "detail": "누적구간 신저가",
+   "strength": 2
+  },
+  {
+   "name": "테슬라",
+   "code": "TSLA",
+   "market": "US",
+   "type": "이슈가열",
+   "detail": "최근 뉴스 5일 활발·3일 7건",
+   "strength": 2
+  },
+  {
+   "name": "팔란티어",
+   "code": "PLTR",
    "market": "US",
    "type": "이슈가열",
    "detail": "최근 뉴스 5일 활발·3일 6건",
    "strength": 2
   },
   {
-   "name": "엔비디아",
-   "code": "NVDA",
-   "market": "US",
-   "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -34.2% 눌림(역발상 관심)",
-   "strength": 2
-  },
-  {
-   "name": "테슬라",
-   "code": "TSLA",
-   "market": "US",
-   "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 4건",
-   "strength": 2
-  },
-  {
-   "name": "테슬라",
-   "code": "TSLA",
-   "market": "US",
-   "type": "괴리",
-   "detail": "뉴스+주가 +8.4% 동반(과열 경계)",
-   "strength": 2
-  },
-  {
-   "name": "팔란티어",
-   "code": "PLTR",
-   "market": "US",
-   "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 3건",
-   "strength": 2
-  },
-  {
    "name": "팔란티어",
    "code": "PLTR",
    "market": "US",
    "type": "괴리",
-   "detail": "뉴스+주가 +13.5% 동반(과열 경계)",
+   "detail": "뉴스+주가 +15.1% 동반(과열 경계)",
    "strength": 2
   },
   {
-   "name": "한국전력",
-   "code": "015760",
+   "name": "퓨쳐켐",
+   "code": "220100",
    "market": "KR",
    "type": "급변",
-   "detail": "+3.0% 급등",
+   "detail": "-3.9% 급락",
+   "strength": 2
+  },
+  {
+   "name": "한국전력",
+   "code": "015760",
+   "market": "KR",
+   "type": "이슈가열",
+   "detail": "최근 뉴스 4일 활발·3일 7건",
    "strength": 2
   },
   {
@@ -231,7 +263,7 @@
    "code": "015760",
    "market": "KR",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -13.8% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -16.2% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -239,7 +271,7 @@
    "code": "005380",
    "market": "KR",
    "type": "이슈가열",
-   "detail": "최근 뉴스 4일 활발·3일 5건",
+   "detail": "최근 뉴스 5일 활발·3일 7건",
    "strength": 2
   },
   {
@@ -247,7 +279,7 @@
    "code": "005380",
    "market": "KR",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -22.7% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -24.4% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -259,19 +291,11 @@
    "strength": 1
   },
   {
-   "name": "SK하이닉스",
-   "code": "000660",
+   "name": "네이버",
+   "code": "035420",
    "market": "KR",
    "type": "이슈가열",
-   "detail": "최근 뉴스 3일 활발·3일 4건",
-   "strength": 1
-  },
-  {
-   "name": "두산에너빌리티",
-   "code": "034020",
-   "market": "KR",
-   "type": "이슈가열",
-   "detail": "최근 뉴스 3일 활발·3일 2건",
+   "detail": "최근 뉴스 3일 활발·3일 1건",
    "strength": 1
   },
   {
@@ -280,14 +304,6 @@
    "market": "KR",
    "type": "이슈가열",
    "detail": "최근 뉴스 3일 활발·3일 1건",
-   "strength": 1
-  },
-  {
-   "name": "한국전력",
-   "code": "015760",
-   "market": "KR",
-   "type": "이슈가열",
-   "detail": "최근 뉴스 3일 활발·3일 5건",
    "strength": 1
   }
  ]
