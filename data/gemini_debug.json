@@ -1,34 +1,50 @@
 {
-  "generated": "2026-12-25T11:15:48+09:00",
+  "generated": "2026-12-25T20:52:31+09:00",
   "model": "gemini-3.6-flash",
   "key_present": true,
   "key_prefix": "AQ.A",
-  "gem_calls_made": 5,
+  "gem_calls_made": 24,
   "gem_call_cap": 80,
-  "gem_quota_exhausted": true,
-  "elapsed_sec": 541.2,
+  "gem_quota_exhausted": false,
+  "elapsed_sec": 564.1,
   "notable": [
-    "블룸에너지",
-    "엔비디아",
-    "스페이스X",
-    "GE베르노바",
     "LG전자",
-    "SK하이닉스"
+    "마이크로소프트",
+    "알파벳",
+    "두산에너빌리티",
+    "엔비디아",
+    "아마존"
   ],
   "market_note": false,
   "analyst_notes_ok": 0,
   "branch_counts": {
-    "triage_nojson": 1,
-    "empty_text": 1,
-    "hl_http_error": 1,
-    "http_error": 1,
-    "offline_or_budget": 3670
+    "triage_nojson": 3,
+    "http_error": 4,
+    "hl_http_error": 2,
+    "empty_text": 3,
+    "hl_ok": 5,
+    "summary_refused": 3,
+    "hl_empty": 2,
+    "triage_http_error": 1,
+    "offline_or_budget": 3652
   },
   "samples": [
     {
       "branch": "triage_nojson",
       "name": "애플",
-      "snippet": "전망. Might be worth tag \"제품\" or \""
+      "snippet": "but let's check others.\n    - `2"
+    },
+    {
+      "branch": "http_error",
+      "status": null,
+      "msg": "",
+      "code": null,
+      "estatus": null,
+      "key_prefix": "AQ.A"
+    },
+    {
+      "branch": "hl_http_error",
+      "status": null
     },
     {
       "branch": "empty_text",
@@ -38,39 +54,43 @@
     },
     {
       "branch": "hl_http_error",
-      "status": null
+      "status": 503
     },
     {
       "branch": "http_error",
-      "status": 429,
-      "msg": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.goo",
-      "code": 429,
-      "estatus": "RESOURCE_EXHAUSTED",
+      "status": null,
+      "msg": "",
+      "code": null,
+      "estatus": null,
       "key_prefix": "AQ.A"
     },
     {
-      "branch": "offline_or_budget"
+      "branch": "hl_ok",
+      "snippet": "※ 제목 기반 추정(본문 미확인)\n※ 제목 기반 추정(본문 미확인"
     },
     {
-      "branch": "offline_or_budget"
+      "branch": "triage_nojson",
+      "name": "마이크로소프트",
+      "snippet": "Offshoring, Puts Kroger, Microsoft Under Scrut"
     },
     {
-      "branch": "offline_or_budget"
+      "branch": "summary_refused",
+      "snippet": "요약불가"
     },
     {
-      "branch": "offline_or_budget"
+      "branch": "hl_ok",
+      "snippet": "※ 제목 기반 추정(본문 미확인)\n※ 제목 기반 추정(본문 미"
     },
     {
-      "branch": "offline_or_budget"
+      "branch": "http_error",
+      "status": 503,
+      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "code": 503,
+      "estatus": "UNAVAILABLE",
+      "key_prefix": "AQ.A"
     },
     {
-      "branch": "offline_or_budget"
-    },
-    {
-      "branch": "offline_or_budget"
-    },
-    {
-      "branch": "offline_or_budget"
+      "branch": "hl_empty"
     }
   ]
 }
