@@ -1,58 +1,34 @@
 {
-  "generated": "2026-12-24T21:00:25+09:00",
+  "generated": "2026-12-25T11:15:48+09:00",
   "model": "gemini-3.6-flash",
   "key_present": true,
   "key_prefix": "AQ.A",
-  "gem_calls_made": 27,
+  "gem_calls_made": 5,
   "gem_call_cap": 80,
   "gem_quota_exhausted": true,
-  "elapsed_sec": 546.9,
+  "elapsed_sec": 541.2,
   "notable": [
     "블룸에너지",
     "엔비디아",
     "스페이스X",
     "GE베르노바",
     "LG전자",
-    "팔란티어"
+    "SK하이닉스"
   ],
   "market_note": false,
   "analyst_notes_ok": 0,
   "branch_counts": {
     "triage_nojson": 1,
-    "http_error": 6,
-    "hl_ok": 4,
-    "summary_refused": 2,
-    "empty_text": 3,
-    "triage_http_error": 3,
-    "hl_empty": 3,
-    "hl_http_error": 3,
-    "offline_or_budget": 3629
+    "empty_text": 1,
+    "hl_http_error": 1,
+    "http_error": 1,
+    "offline_or_budget": 3670
   },
   "samples": [
     {
       "branch": "triage_nojson",
       "name": "애플",
-      "snippet": "Stake Was Worth $76 Billion at Last Count"
-    },
-    {
-      "branch": "http_error",
-      "status": 503,
-      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "code": 503,
-      "estatus": "UNAVAILABLE",
-      "key_prefix": "AQ.A"
-    },
-    {
-      "branch": "hl_ok",
-      "snippet": "※ 제목 기반 추정(본문 미확인)\n※ 제목 기반 추정(본문 미확인"
-    },
-    {
-      "branch": "summary_refused",
-      "snippet": "요약불가"
-    },
-    {
-      "branch": "hl_ok",
-      "snippet": "※ 제목 기반 추정(본문 미확인)\n※ 제목 기반 추정(본문 미확인"
+      "snippet": "전망. Might be worth tag \"제품\" or \""
     },
     {
       "branch": "empty_text",
@@ -61,36 +37,40 @@
       "urlmeta": ""
     },
     {
-      "branch": "hl_ok",
-      "snippet": "※ 제목 기반 추정(본문 미확인)\n시 구매 (last-minute purchase) sales."
-    },
-    {
-      "branch": "triage_http_error",
-      "status": null,
-      "name": "마이크로소프트"
-    },
-    {
-      "branch": "http_error",
-      "status": 503,
-      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "code": 503,
-      "estatus": "UNAVAILABLE",
-      "key_prefix": "AQ.A"
-    },
-    {
-      "branch": "hl_empty"
-    },
-    {
-      "branch": "http_error",
-      "status": 503,
-      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "code": 503,
-      "estatus": "UNAVAILABLE",
-      "key_prefix": "AQ.A"
-    },
-    {
       "branch": "hl_http_error",
       "status": null
+    },
+    {
+      "branch": "http_error",
+      "status": 429,
+      "msg": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.goo",
+      "code": 429,
+      "estatus": "RESOURCE_EXHAUSTED",
+      "key_prefix": "AQ.A"
+    },
+    {
+      "branch": "offline_or_budget"
+    },
+    {
+      "branch": "offline_or_budget"
+    },
+    {
+      "branch": "offline_or_budget"
+    },
+    {
+      "branch": "offline_or_budget"
+    },
+    {
+      "branch": "offline_or_budget"
+    },
+    {
+      "branch": "offline_or_budget"
+    },
+    {
+      "branch": "offline_or_budget"
+    },
+    {
+      "branch": "offline_or_budget"
     }
   ]
 }
