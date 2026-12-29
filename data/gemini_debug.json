@@ -1,46 +1,37 @@
 {
-  "generated": "2026-12-29T13:09:21+09:00",
+  "generated": "2026-12-29T22:13:10+09:00",
   "model": "gemini-3.6-flash",
   "key_present": true,
   "key_prefix": "AQ.A",
-  "gem_calls_made": 10,
+  "gem_calls_made": 21,
   "gem_call_cap": 80,
-  "gem_quota_exhausted": true,
-  "elapsed_sec": 542.3,
+  "gem_quota_exhausted": false,
+  "elapsed_sec": 559.6,
   "notable": [
     "퓨쳐켐",
-    "SK하이닉스",
-    "현대차",
     "두산에너빌리티",
+    "삼성전기",
     "테슬라",
-    "삼성전기"
+    "한국전력",
+    "메타"
   ],
   "market_note": false,
   "analyst_notes_ok": 0,
   "branch_counts": {
-    "triage_nojson": 1,
-    "empty_text": 1,
+    "triage_nojson": 2,
+    "http_error": 8,
     "hl_ok": 1,
-    "http_error": 2,
-    "hl_http_error": 2,
+    "summary_refused": 1,
+    "hl_http_error": 7,
     "triage_http_error": 1,
-    "offline_or_budget": 3739
+    "hl_empty": 1,
+    "offline_or_budget": 3753
   },
   "samples": [
     {
       "branch": "triage_nojson",
       "name": "애플",
-      "snippet": "firm with a concrete target price, nor earnings/guidance"
-    },
-    {
-      "branch": "empty_text",
-      "status": 200,
-      "finish": "MAX_TOKENS",
-      "urlmeta": ""
-    },
-    {
-      "branch": "hl_ok",
-      "snippet": "※ 제목 기반 추정(본문 미확인)\n※ 제목 기반 추정(본문"
+      "snippet": "allocation advice (\"how to split $3000"
     },
     {
       "branch": "http_error",
@@ -51,8 +42,16 @@
       "key_prefix": "AQ.A"
     },
     {
+      "branch": "hl_ok",
+      "snippet": "※ 제목 기반 추정(본문 미확인)\n※ 제목 기반 추정(본문 미확인"
+    },
+    {
+      "branch": "summary_refused",
+      "snippet": "요약불가"
+    },
+    {
       "branch": "hl_http_error",
-      "status": 503
+      "status": null
     },
     {
       "branch": "http_error",
@@ -68,20 +67,31 @@
     },
     {
       "branch": "triage_http_error",
-      "status": 429,
+      "status": null,
       "name": "마이크로소프트"
     },
     {
-      "branch": "offline_or_budget"
+      "branch": "http_error",
+      "status": null,
+      "msg": "",
+      "code": null,
+      "estatus": null,
+      "key_prefix": "AQ.A"
     },
     {
-      "branch": "offline_or_budget"
+      "branch": "hl_empty"
     },
     {
-      "branch": "offline_or_budget"
+      "branch": "http_error",
+      "status": 503,
+      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "code": 503,
+      "estatus": "UNAVAILABLE",
+      "key_prefix": "AQ.A"
     },
     {
-      "branch": "offline_or_budget"
+      "branch": "hl_http_error",
+      "status": null
     }
   ]
 }
