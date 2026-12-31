@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T11:18:37.169005+09:00",
+ "generated": "2026-12-31T21:48:22.439775+09:00",
  "date": "2026-12-31",
  "signals": [
   {
@@ -23,7 +23,7 @@
    "code": "GEV",
    "market": "US",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -15.4% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -15.7% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -71,7 +71,7 @@
    "code": "035420",
    "market": "KR",
    "type": "이슈가열",
-   "detail": "최근 뉴스 4일 활발·3일 4건",
+   "detail": "최근 뉴스 4일 활발·3일 5건",
    "strength": 2
   },
   {
@@ -87,7 +87,7 @@
    "code": "MSFT",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 13건",
+   "detail": "최근 뉴스 5일 활발·3일 15건",
    "strength": 2
   },
   {
@@ -103,7 +103,7 @@
    "code": "META",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 7건",
+   "detail": "최근 뉴스 5일 활발·3일 9건",
    "strength": 2
   },
   {
@@ -111,7 +111,7 @@
    "code": "META",
    "market": "US",
    "type": "괴리",
-   "detail": "뉴스+주가 +31.3% 동반(과열 경계)",
+   "detail": "뉴스+주가 +28.2% 동반(과열 경계)",
    "strength": 2
   },
   {
@@ -119,7 +119,7 @@
    "code": "BE",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 12건",
+   "detail": "최근 뉴스 5일 활발·3일 13건",
    "strength": 2
   },
   {
@@ -135,7 +135,7 @@
    "code": "009150",
    "market": "KR",
    "type": "이슈가열",
-   "detail": "최근 뉴스 4일 활발·3일 4건",
+   "detail": "최근 뉴스 4일 활발·3일 6건",
    "strength": 2
   },
   {
@@ -151,7 +151,7 @@
    "code": "005930",
    "market": "KR",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 9건",
+   "detail": "최근 뉴스 5일 활발·3일 11건",
    "strength": 2
   },
   {
@@ -167,7 +167,7 @@
    "code": "SPCX",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 11건",
+   "detail": "최근 뉴스 5일 활발·3일 13건",
    "strength": 2
   },
   {
@@ -175,12 +175,20 @@
    "code": "SPCX",
    "market": "US",
    "type": "괴리",
-   "detail": "뉴스+주가 +12.8% 동반(과열 경계)",
+   "detail": "뉴스+주가 +10.2% 동반(과열 경계)",
    "strength": 2
   },
   {
    "name": "아마존",
    "code": "AMZN",
+   "market": "US",
+   "type": "이슈가열",
+   "detail": "최근 뉴스 5일 활발·3일 13건",
+   "strength": 2
+  },
+  {
+   "name": "알파벳",
+   "code": "GOOGL",
    "market": "US",
    "type": "이슈가열",
    "detail": "최근 뉴스 5일 활발·3일 11건",
@@ -190,16 +198,8 @@
    "name": "알파벳",
    "code": "GOOGL",
    "market": "US",
-   "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 10건",
-   "strength": 2
-  },
-  {
-   "name": "알파벳",
-   "code": "GOOGL",
-   "market": "US",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -17.2% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -18.2% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -207,7 +207,7 @@
    "code": "AAPL",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 13건",
+   "detail": "최근 뉴스 5일 활발·3일 15건",
    "strength": 2
   },
   {
@@ -215,7 +215,7 @@
    "code": "AAPL",
    "market": "US",
    "type": "괴리",
-   "detail": "뉴스+주가 +11.0% 동반(과열 경계)",
+   "detail": "뉴스+주가 +9.9% 동반(과열 경계)",
    "strength": 2
   },
   {
@@ -223,7 +223,7 @@
    "code": "NVDA",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 12건",
+   "detail": "최근 뉴스 5일 활발·3일 14건",
    "strength": 2
   },
   {
@@ -231,7 +231,7 @@
    "code": "NVDA",
    "market": "US",
    "type": "괴리",
-   "detail": "뉴스 활발한데 주가 -34.7% 눌림(역발상 관심)",
+   "detail": "뉴스 활발한데 주가 -36.3% 눌림(역발상 관심)",
    "strength": 2
   },
   {
@@ -247,7 +247,7 @@
    "code": "PLTR",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 11건",
+   "detail": "최근 뉴스 5일 활발·3일 12건",
    "strength": 2
   },
   {
@@ -255,7 +255,15 @@
    "code": "PLTR",
    "market": "US",
    "type": "괴리",
-   "detail": "뉴스+주가 +15.9% 동반(과열 경계)",
+   "detail": "뉴스+주가 +18.3% 동반(과열 경계)",
+   "strength": 2
+  },
+  {
+   "name": "팔란티어",
+   "code": "PLTR",
+   "market": "US",
+   "type": "모멘텀",
+   "detail": "누적구간 신고가 경신",
    "strength": 2
   },
   {
@@ -271,7 +279,7 @@
    "code": "005380",
    "market": "KR",
    "type": "이슈가열",
-   "detail": "최근 뉴스 4일 활발·3일 3건",
+   "detail": "최근 뉴스 4일 활발·3일 4건",
    "strength": 2
   },
   {
@@ -283,19 +291,19 @@
    "strength": 2
   },
   {
-   "name": "GE베르노바",
-   "code": "GEV",
+   "name": "스페이스X",
+   "code": "SPCX",
    "market": "US",
    "type": "모멘텀",
    "detail": "단기 이평 하향 이탈(하락 전환 조짐)",
    "strength": 1
   },
   {
-   "name": "팔란티어",
-   "code": "PLTR",
+   "name": "아마존",
+   "code": "AMZN",
    "market": "US",
    "type": "모멘텀",
-   "detail": "단기 이평 상향 돌파(상승 전환 조짐)",
+   "detail": "단기 이평 하향 이탈(하락 전환 조짐)",
    "strength": 1
   },
   {
