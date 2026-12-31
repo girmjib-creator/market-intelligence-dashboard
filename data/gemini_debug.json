@@ -1,46 +1,34 @@
 {
-  "generated": "2026-12-30T21:26:13+09:00",
+  "generated": "2026-12-31T11:18:37+09:00",
   "model": "gemini-3.6-flash",
   "key_present": true,
   "key_prefix": "AQ.A",
-  "gem_calls_made": 22,
+  "gem_calls_made": 6,
   "gem_call_cap": 80,
   "gem_quota_exhausted": true,
-  "elapsed_sec": 542.4,
+  "elapsed_sec": 540.2,
   "notable": [
     "퓨쳐켐",
     "SK바이오사이언스",
     "블룸에너지",
-    "SK하이닉스",
     "삼성전자",
+    "알파벳",
     "네이버"
   ],
   "market_note": false,
   "analyst_notes_ok": 0,
   "branch_counts": {
-    "triage_nojson": 2,
-    "empty_text": 4,
-    "hl_empty": 3,
-    "http_error": 5,
+    "triage_nojson": 1,
+    "http_error": 2,
     "hl_ok": 1,
-    "hl_http_error": 5,
-    "triage_http_error": 1,
-    "offline_or_budget": 3784
+    "hl_http_error": 1,
+    "offline_or_budget": 3830
   },
   "samples": [
     {
       "branch": "triage_nojson",
       "name": "애플",
-      "snippet": "petty reason (Yahoo Finance)\n   -"
-    },
-    {
-      "branch": "empty_text",
-      "status": 200,
-      "finish": "MAX_TOKENS",
-      "urlmeta": ""
-    },
-    {
-      "branch": "hl_empty"
+      "snippet": "\". Let's check tag definitions: \"수"
     },
     {
       "branch": "http_error",
@@ -52,43 +40,40 @@
     },
     {
       "branch": "hl_ok",
-      "snippet": "※ 제목 기반 추정(본문 미확인)\n※ 제목 기반 추정(본문 미"
-    },
-    {
-      "branch": "empty_text",
-      "status": 200,
-      "finish": "MAX_TOKENS",
-      "urlmeta": ""
-    },
-    {
-      "branch": "hl_http_error",
-      "status": null
-    },
-    {
-      "branch": "triage_http_error",
-      "status": null,
-      "name": "마이크로소프트"
-    },
-    {
-      "branch": "empty_text",
-      "status": 200,
-      "finish": "MAX_TOKENS",
-      "urlmeta": ""
-    },
-    {
-      "branch": "hl_empty"
+      "snippet": "※ 제목 기반 추정(본문 미확인)"
     },
     {
       "branch": "http_error",
-      "status": 503,
-      "msg": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "code": 503,
-      "estatus": "UNAVAILABLE",
+      "status": null,
+      "msg": "",
+      "code": null,
+      "estatus": null,
       "key_prefix": "AQ.A"
     },
     {
       "branch": "hl_http_error",
-      "status": 503
+      "status": 429
+    },
+    {
+      "branch": "offline_or_budget"
+    },
+    {
+      "branch": "offline_or_budget"
+    },
+    {
+      "branch": "offline_or_budget"
+    },
+    {
+      "branch": "offline_or_budget"
+    },
+    {
+      "branch": "offline_or_budget"
+    },
+    {
+      "branch": "offline_or_budget"
+    },
+    {
+      "branch": "offline_or_budget"
     }
   ]
 }

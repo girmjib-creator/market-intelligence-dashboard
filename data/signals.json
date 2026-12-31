@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T21:26:13.987901+09:00",
- "date": "2026-12-30",
+ "generated": "2026-12-31T11:18:37.169005+09:00",
+ "date": "2026-12-31",
  "signals": [
   {
    "name": "퓨쳐켐",
@@ -30,6 +30,14 @@
    "name": "LG전자",
    "code": "066570",
    "market": "KR",
+   "type": "이슈가열",
+   "detail": "최근 뉴스 4일 활발·3일 4건",
+   "strength": 2
+  },
+  {
+   "name": "LG전자",
+   "code": "066570",
+   "market": "KR",
    "type": "괴리",
    "detail": "뉴스 활발한데 주가 -15.4% 눌림(역발상 관심)",
    "strength": 2
@@ -47,7 +55,7 @@
    "code": "000660",
    "market": "KR",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 9건",
+   "detail": "최근 뉴스 4일 활발·3일 5건",
    "strength": 2
   },
   {
@@ -63,7 +71,7 @@
    "code": "035420",
    "market": "KR",
    "type": "이슈가열",
-   "detail": "최근 뉴스 4일 활발·3일 5건",
+   "detail": "최근 뉴스 4일 활발·3일 4건",
    "strength": 2
   },
   {
@@ -79,7 +87,7 @@
    "code": "MSFT",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 16건",
+   "detail": "최근 뉴스 5일 활발·3일 13건",
    "strength": 2
   },
   {
@@ -95,7 +103,7 @@
    "code": "META",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 8건",
+   "detail": "최근 뉴스 5일 활발·3일 7건",
    "strength": 2
   },
   {
@@ -143,7 +151,7 @@
    "code": "005930",
    "market": "KR",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 12건",
+   "detail": "최근 뉴스 5일 활발·3일 9건",
    "strength": 2
   },
   {
@@ -159,7 +167,7 @@
    "code": "SPCX",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 13건",
+   "detail": "최근 뉴스 5일 활발·3일 11건",
    "strength": 2
   },
   {
@@ -175,7 +183,7 @@
    "code": "AMZN",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 13건",
+   "detail": "최근 뉴스 5일 활발·3일 11건",
    "strength": 2
   },
   {
@@ -199,7 +207,7 @@
    "code": "AAPL",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 11건",
+   "detail": "최근 뉴스 5일 활발·3일 13건",
    "strength": 2
   },
   {
@@ -215,7 +223,7 @@
    "code": "NVDA",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 15건",
+   "detail": "최근 뉴스 5일 활발·3일 12건",
    "strength": 2
   },
   {
@@ -231,7 +239,7 @@
    "code": "TSLA",
    "market": "US",
    "type": "이슈가열",
-   "detail": "최근 뉴스 5일 활발·3일 16건",
+   "detail": "최근 뉴스 5일 활발·3일 13건",
    "strength": 2
   },
   {
@@ -254,14 +262,6 @@
    "name": "한국전력",
    "code": "015760",
    "market": "KR",
-   "type": "이슈가열",
-   "detail": "최근 뉴스 4일 활발·3일 4건",
-   "strength": 2
-  },
-  {
-   "name": "한국전력",
-   "code": "015760",
-   "market": "KR",
    "type": "괴리",
    "detail": "뉴스 활발한데 주가 -13.7% 눌림(역발상 관심)",
    "strength": 2
@@ -271,7 +271,7 @@
    "code": "005380",
    "market": "KR",
    "type": "이슈가열",
-   "detail": "최근 뉴스 4일 활발·3일 6건",
+   "detail": "최근 뉴스 4일 활발·3일 3건",
    "strength": 2
   },
   {
@@ -283,43 +283,27 @@
    "strength": 2
   },
   {
-   "name": "LG전자",
-   "code": "066570",
-   "market": "KR",
-   "type": "이슈가열",
-   "detail": "최근 뉴스 3일 활발·3일 6건",
-   "strength": 1
-  },
-  {
-   "name": "SK바이오사이언스",
-   "code": "302440",
-   "market": "KR",
-   "type": "이슈가열",
-   "detail": "최근 뉴스 3일 활발·3일 2건",
-   "strength": 1
-  },
-  {
-   "name": "마이크로소프트",
-   "code": "MSFT",
+   "name": "GE베르노바",
+   "code": "GEV",
    "market": "US",
    "type": "모멘텀",
    "detail": "단기 이평 하향 이탈(하락 전환 조짐)",
    "strength": 1
   },
   {
-   "name": "블룸에너지",
-   "code": "BE",
+   "name": "팔란티어",
+   "code": "PLTR",
    "market": "US",
    "type": "모멘텀",
-   "detail": "단기 이평 하향 이탈(하락 전환 조짐)",
+   "detail": "단기 이평 상향 돌파(상승 전환 조짐)",
    "strength": 1
   },
   {
    "name": "한국전력",
    "code": "015760",
    "market": "KR",
-   "type": "모멘텀",
-   "detail": "단기 이평 하향 이탈(하락 전환 조짐)",
+   "type": "이슈가열",
+   "detail": "최근 뉴스 3일 활발·3일 4건",
    "strength": 1
   }
  ]
